@@ -57,8 +57,8 @@ test('fontes são locais e o pacote público não inclui retratos, fontes intern
 test('Área do aluno mantém acesso real e identifica corretamente o estágio dos aplicativos',()=>{
  const aluno=read('aluno/index.html'), app=read('app/index.html');
  assert.match(aluno,/noindex, nofollow/);
- assert.match(aluno,/data-platform-link href="https:\/\/sayford-estudos-piloto\.aridfawn2\.chatgpt\.site\/"/);
- assert.match(aluno,/conta do ChatGPT/);
+ assert.match(aluno,/data-platform-link href="https:\/\/app\.sayford\.com\.br\/entrar"/);
+ assert.doesNotMatch(aluno,/conta do ChatGPT/);
  assert.equal((aluno.match(/ disabled>/g)||[]).length,2);
  assert.doesNotMatch(aluno,/<form|Instalar app|Adicionar à Tela/);
  assert.match(app,/url=\/aluno\//);
