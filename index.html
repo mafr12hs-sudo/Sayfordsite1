@@ -262,13 +262,28 @@
           </ul>
           <a class="button button-outline-light" href="/aluno/">Entrar na área do aluno <span class="arrow-out" aria-hidden="true"></span></a>
         </div>
-        <figure class="platform-app">
+        <div class="platform-gallery" data-carousel aria-label="Conheça a plataforma Sayford">
+          <div data-carousel-swipe>
+        <figure class="platform-app" id="plataforma-celular" role="group" aria-label="Plataforma no celular, 1 de 2" data-carousel-item>
           <img src="assets/sayford-app-android-iphone.webp" alt="Ilustração de dois celulares com as cores da Sayford, sem mostrar telas internas da plataforma" width="1120" height="630" loading="lazy" decoding="async">
           <figcaption>
             <strong>Sua preparação continua no celular</strong>
-            <span>Android em teste. Versão para iPhone em desenvolvimento.</span>
+            <span>Acesse pelo navegador do celular ou computador.</span>
           </figcaption>
         </figure>
+            <figure class="platform-app" id="plataforma-aula" role="group" aria-label="Videoaula real, 2 de 2" data-carousel-item hidden>
+              <img src="assets/sayford-aula-real.svg" alt="Captura real do Say Explica: professor ilustrado apresenta a diferença entre Anna works from home e today she's going to an office." width="480" height="307" loading="lazy" decoding="async">
+              <figcaption><strong>Say Explica: conheça o conteúdo antes da aula</strong><span>Uma captura real das nossas videoaulas de preparação.</span></figcaption>
+            </figure>
+          </div>
+          <div class="carousel-controls" role="group" aria-label="Navegação das imagens da plataforma" hidden>
+            <button class="carousel-arrow carousel-previous" type="button" data-carousel-step="-1" aria-label="Imagem anterior"><span aria-hidden="true"></span></button>
+            <button class="carousel-dot" type="button" data-carousel-slide="0" aria-controls="plataforma-celular" aria-label="Mostrar plataforma no celular" aria-pressed="true"><span aria-hidden="true"></span></button>
+            <button class="carousel-dot" type="button" data-carousel-slide="1" aria-controls="plataforma-aula" aria-label="Mostrar videoaula real" aria-pressed="false"><span aria-hidden="true"></span></button>
+            <button class="carousel-arrow carousel-next" type="button" data-carousel-step="1" aria-label="Próxima imagem"><span aria-hidden="true"></span></button>
+          </div>
+          <p class="carousel-status" role="status" aria-atomic="true"></p>
+        </div>
       </div>
     </section>
 

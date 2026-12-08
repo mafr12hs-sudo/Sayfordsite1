@@ -15,7 +15,7 @@ const pages = ['index.html','privacidade.html','404.html','aluno/index.html','ap
 const assets = [
   'assets/sayford-logo-aprovado.png','assets/sayford.css','assets/sayford.js','assets/sayford-icon.png','assets/apple-touch-icon.png','assets/sayford-social.jpg',
   'assets/campanha-escola.webp','assets/campanha-escola-mobile.webp','assets/campanha-horarios.webp','assets/campanha-horarios-mobile.webp',
-  'assets/sayford-app-android-iphone.webp',
+  'assets/sayford-app-android-iphone.webp', 'assets/sayford-aula-real.svg',
   'assets/depoimentos/Final-vitor.webp',
   'assets/depoimentos/isadora.webp',
   'assets/depoimentos/Lara-final.webp',
